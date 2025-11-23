@@ -1,0 +1,62 @@
+{
+    "departments": {
+        "id": "INT",
+        "name": "TEXT",
+        "location": "TEXT"
+    },
+    "medical_staff": {
+        "id": "INT",
+        "first_name": "TEXT",
+        "last_name": "TEXT",
+        "role": "TEXT",
+        "department_id": "INT",
+        "phone": "TEXT"
+    },
+    "patients": {
+        "id": "INT",
+        "first_name": "TEXT",
+        "last_name": "TEXT",
+        "dob": "TEXT",
+        "gender": "TEXT",
+        "phone": "TEXT",
+        "address": "TEXT"
+    },
+    "visits": {
+        "id": "INT",
+        "patient_id": "INT",
+        "staff_id": "INT",
+        "visit_date": "TEXT",
+        "reason": "TEXT",
+        "department_id": "INT"
+    },
+    "lab_tests": {
+        "id": "INT",
+        "visit_id": "INT",
+        "test_name": "TEXT",
+        "result": "TEXT",
+        "test_date": "TEXT",
+        "staff_id": "INT"
+    },
+    "prescriptions": {
+        "id": "INT",
+        "visit_id": "INT",
+        "medicine": "TEXT",
+        "dosage": "TEXT",
+        "duration": "TEXT",
+        "staff_id": "INT"
+    },
+    "diagnosis": {
+        "id": "INT",
+        "visit_id": "INT",
+        "diagnosis": "TEXT",
+        "notes": "TEXT",
+        "staff_id": "INT"
+    },
+    "payments": {
+        "id": "INT",
+        "visit_id": "INT",
+        "amount": "FLOAT",
+        "payment_date": "TEXT",
+        "method": "TEXT"
+    }
+}

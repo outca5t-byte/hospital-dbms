@@ -1,0 +1,9 @@
+[
+    {
+        "visit_id": 1,
+        "diagnosis": "Healthy",
+        "notes": "Routine checkup",
+        "staff_id": 1,
+        "id": 1
+    }
+]

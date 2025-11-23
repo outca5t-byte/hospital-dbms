@@ -1,0 +1,20 @@
+[
+    {
+        "first_name": "Mary",
+        "last_name": "Wanjiku",
+        "dob": "1990-05-12",
+        "gender": "Female",
+        "phone": "0700111222",
+        "address": "Nairobi",
+        "id": 1
+    },
+    {
+        "first_name": "Peter",
+        "last_name": "Mwangi",
+        "dob": "1985-09-20",
+        "gender": "Male",
+        "phone": "0700222333",
+        "address": "Nairobi",
+        "id": 2
+    }
+]

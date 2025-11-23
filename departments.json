@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Cardiology",
+        "location": "1st Floor",
+        "id": 1
+    },
+    {
+        "name": "Neurology",
+        "location": "2nd Floor",
+        "id": 2
+    },
+    {
+        "name": "Pediatrics",
+        "location": "3rd floor",
+        "id": 3
+    }
+]

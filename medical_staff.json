@@ -1,0 +1,18 @@
+[
+    {
+        "first_name": "Alice",
+        "last_name": "Kariuki",
+        "role": "Doctor",
+        "department_id": 1,
+        "phone": "0712345678",
+        "id": 1
+    },
+    {
+        "first_name": "John",
+        "last_name": "Otieno",
+        "role": "Nurse",
+        "department_id": 2,
+        "phone": "0723456789",
+        "id": 2
+    }
+]

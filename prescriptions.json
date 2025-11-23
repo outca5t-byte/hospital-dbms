@@ -1,0 +1,10 @@
+[
+    {
+        "visit_id": 1,
+        "medicine": "Paracetamol",
+        "dosage": "500mg",
+        "duration": "5 days",
+        "staff_id": 1,
+        "id": 1
+    }
+]

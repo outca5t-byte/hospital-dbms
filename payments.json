@@ -1,0 +1,9 @@
+[
+    {
+        "visit_id": 1,
+        "amount": 1000.0,
+        "payment_date": "2025-11-23",
+        "method": "Cash",
+        "id": 1
+    }
+]

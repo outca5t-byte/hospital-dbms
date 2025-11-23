@@ -1,0 +1,10 @@
+[
+    {
+        "patient_id": 1,
+        "staff_id": 1,
+        "visit_date": "2025-11-23",
+        "reason": "Checkup",
+        "department_id": 1,
+        "id": 1
+    }
+]
